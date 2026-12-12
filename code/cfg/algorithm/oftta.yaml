@@ -1,0 +1,5 @@
+#---------------------------------- adaptation -------------------------------------------#
+# specify the adaptation method used; 'oftta' is chosen here
+adaption: 'oftta'
+# the number of filters is defined as 25
+filter_K: 25

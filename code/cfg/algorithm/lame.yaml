@@ -1,0 +1,9 @@
+adaption: 'lame'
+
+
+AFFINITY: 'kNN'          # options: 'rbf', 'kNN', 'linear'# options: 'rbf', 'kNN', 'linear'
+SIGMA: 1.0               # RBF kernel bandwidth (only effective for rbf_affinity)
+KNN: 10                  # k-nearest-neighbor parameter (used by both rbf and kNN)
+FORCE_SYMMETRY: false     # whether to force the affinity matrix to be symmetric
+
+

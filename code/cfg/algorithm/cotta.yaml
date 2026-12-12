@@ -1,0 +1,15 @@
+
+adaption: cotta
+ARCH: Standard
+
+
+N_AUGMENTATIONS: 32   # ✅ required, used for the multiple augmentation voting predictions in CoTTA
+
+
+MOMENTUM: 0.999        # ✅ used for the EMA update
+
+
+RST: 0.01              # ✅ stochastic restoration ratio
+AP: 0.92               # ✅ anchor prediction confidence threshold
+
+NOISE_STD: 0.005
